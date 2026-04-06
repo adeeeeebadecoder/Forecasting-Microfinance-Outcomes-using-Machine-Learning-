@@ -1,16 +1,6 @@
-<<<<<<< HEAD
-
-=======
->>>>>>> cfac51bba41c690272abc5b87e3f18872aef01e1
 streamlit
 pandas
 numpy
 scikit-learn
-<<<<<<< HEAD
 matplotlib
 joblib
-=======
-joblib
-imbalanced-learn
-openpyxl
->>>>>>> cfac51bba41c690272abc5b87e3f18872aef01e1
