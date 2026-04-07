@@ -33,10 +33,10 @@ with col1:
         min_value=0
     )
 
-    CoapplicantIncome = st.number_input(
-        "Coapplicant Income",
-        min_value=0
-    )
+    # CoapplicantIncome = st.number_input(
+    #     "Coapplicant Income",
+    #     min_value=0
+    # )
 
     LoanAmount = st.number_input(
         "Loan Amount",
@@ -46,6 +46,11 @@ with col1:
     Loan_Amount_Term = st.number_input(
         "Loan Term",
         min_value=1
+    )
+    
+    Business_Profit = st.number_input(
+        "Profit From Loan Purpose",
+        min_value=0
     )
 
 with col2:
@@ -60,10 +65,7 @@ with col2:
         [0, 1, 2, 3]
     )
 
-    Business_Profit = st.number_input(
-        "Profit From Loan Purpose",
-        min_value=0
-    )
+   
 
     Payment_Status = st.selectbox(
         "Payment Status",
@@ -72,7 +74,7 @@ with col2:
 
 # Feature Engineering
 
-Total_Income = ApplicantIncome + CoapplicantIncome
+Total_Income = ApplicantIncome 
 
 Loan_Income_Ratio = (
 
@@ -87,7 +89,7 @@ Loan_Income_Ratio = (
 features = np.array([
 
     ApplicantIncome,
-    CoapplicantIncome,
+    # CoapplicantIncome,
     LoanAmount,
     Loan_Amount_Term,
     Credit_History,
